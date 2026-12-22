@@ -27,7 +27,7 @@
   // wrangler secret put TURNSTILE_SECRET, then wrangler secret put CONTACT_EMAIL. For wrangler dev they go in
   // .dev.vars, with Cloudflare's test secret: on localhost scripts/contact.js swaps in the matching test site key.
   "vars": {
-    "VERSION": "1.7.0",
+    "VERSION": "1.7.1",
     "TURNSTILE_SITE_KEY": "0x4AAAAAAFshssWMkfbyZ3qi"
   },
   // Download and modal-open counts (worker/index.js). The dataset is created on the first write.

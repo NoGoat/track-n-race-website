@@ -16,7 +16,7 @@ export const TOUR_VIDEO = {
     poster: file('analysis-tour-1080p-poster.jpg'),
     width: 1920,
     height: 1080,
-    label: "A recording of the Analysis screen of Track N Race 1.7.0 building itself: São Paulo's laps 58 and 71 compared in graphs, RPM added and recoloured, then the map with its layers, braking points and data panel",
+    label: "A recording of the Analysis screen of Track N Race 1.7.1 building itself: São Paulo's laps 58 and 71 compared in graphs, RPM added and recoloured, then the map with its layers, braking points and data panel",
     sources: ([
         { src: file('analysis-tour-360p.webm'), type: WEBM, media: '(max-width: 640px) and (max-resolution: 1dppx), (max-width: 320px) and (max-resolution: 2dppx), (max-width: 213px)' },
         { src: file('analysis-tour-720p.webm'), type: WEBM, media: '(max-width: 1280px) and (max-resolution: 1dppx), (max-width: 640px) and (max-resolution: 2dppx), (max-width: 426px)' },

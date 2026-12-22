@@ -1,5 +1,5 @@
 ---
-// The 1.7.0 Analysis page as a guided tour. The window below is a copy of the app's Analysis screen, built from its
+// The 1.7.1 Analysis page as a guided tour. The window below is a copy of the app's Analysis screen, built from its
 // React components, classes and react-select (components/analysis/), fed by two real race recordings
 // (src/assets/analysis-tour/, exported from libtnrp's analysis calls). It opens empty and builds itself.
 import Base from '../layouts/Base.astro';
@@ -15,7 +15,7 @@ import '../styles/pages/analysis.css';
     </Fragment>
 
     <main id="main" class="tour">
-        <h1 class="visually-hidden">Track N Race 1.7.0: the new Analysis map</h1>
+        <h1 class="visually-hidden">Track N Race 1.7.1: the new Analysis map</h1>
         <!-- Without JavaScript: a recording of the run, in <noscript> so pages with JavaScript only download it when
              TourGate plays it instead of the demo. Its sources are in components/analysis/video.ts. -->
         <noscript>
@@ -24,7 +24,7 @@ import '../styles/pages/analysis.css';
                 aria-label={TOUR_VIDEO.label}>
                 {TOUR_VIDEO.sources.map(source => <source {...source} />)}
             </video>
-            <p class="tour-nojs">A recording of the Analysis screen of Track N Race 1.7.0. Turn on JavaScript to use it yourself.</p>
+            <p class="tour-nojs">A recording of the Analysis screen of Track N Race 1.7.1. Turn on JavaScript to use it yourself.</p>
         </noscript>
 
         <div class="js-only">

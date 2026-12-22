@@ -1,4 +1,4 @@
-// The Analysis tour island (pages/analysis.astro): a copy of Track N Race 1.7.0's Analysis screen in its window,
+// The Analysis tour island (pages/analysis.astro): a copy of Track N Race 1.7.1's Analysis screen in its window,
 // title bar (app/components/AppHeaderMacOS.tsx) and playback bar, fed by two race recordings. On load, the run
 // (Tour.tsx) builds the screen one part at a time, then leaves it as a playground.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
